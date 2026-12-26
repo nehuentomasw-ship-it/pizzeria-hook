@@ -1,0 +1,211 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#171717">
+  <meta name="description" content="Pizzería Hook en Saavedra. Pizzas y empanadas. Conocé nuestro menú y contactanos.">
+
+  <title>Hook Pizzería | Saavedra</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="header">
+    <a href="#" class="logo">HOOK<span>.</span></a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">
+      ☰
+    </button>
+
+    <nav class="nav" id="nav">
+      <a href="#inicio">Inicio</a>
+      <a href="#menu">Menú</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#contacto">Contacto</a>
+      <a href="https://www.instagram.com/hook.pizzeria/" target="_blank" rel="noopener" class="nav-cta">Instagram ↗</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="hero" id="inicio">
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+        <span class="eyebrow">PIZZERÍA · SAAVEDRA</span>
+
+        <h1>EL SABOR QUE<br>TE <span>ATRAPA.</span></h1>
+
+        <p>
+          Pizzas y empanadas para disfrutar.
+          El sabor de siempre, en cada pedido.
+        </p>
+
+        <a href="#menu" class="btn btn-yellow">DESCUBRÍ NUESTRO MENÚ ↓</a>
+
+        <div class="hero-location">
+          <span>📍</span> Av. Ruiz Huidobro 4070 · Saavedra
+        </div>
+      </div>
+
+      <div class="hero-stamp">
+        <span>HECHO PARA</span>
+        <strong>DISFRUTAR</strong>
+        <span>UNA Y OTRA VEZ</span>
+      </div>
+    </section>
+
+    <section class="intro section" id="nosotros">
+      <div class="section-tag">BIENVENIDOS A HOOK</div>
+
+      <h2>BUEN SABOR.<br><span>BUENOS MOMENTOS.</span></h2>
+
+      <p>
+        En Hook nos dedicamos a preparar pizzas y empanadas
+        para compartir con quienes más querés.
+        Descubrí nuestra propuesta y encontrá tu próximo favorito.
+      </p>
+    </section>
+
+    <section class="menu-section section" id="menu">
+
+      <div class="section-heading">
+        <div>
+          <div class="section-tag">PARA CADA ANTOJO</div>
+          <h2>NUESTRO <span>MENÚ.</span></h2>
+        </div>
+        <p>Elegí tu próximo favorito.</p>
+      </div>
+
+      <div class="filters" id="filters">
+        <button class="filter active" data-filter="todos">Todo</button>
+        <button class="filter" data-filter="pizzas">Pizzas</button>
+        <button class="filter" data-filter="empanadas">Empanadas</button>
+      </div>
+
+      <div class="menu-grid" id="menuGrid">
+
+        <article class="menu-card" data-category="pizzas">
+          <div class="product-visual pizza-visual">
+            <span>🍕</span>
+            <small>01</small>
+          </div>
+          <div class="product-info">
+            <span class="product-category">PIZZAS</span>
+            <h3>Pizza mozzarella</h3>
+            <p>Consultá la disponibilidad y los tamaños.</p>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="pizzas">
+          <div class="product-visual pizza-visual second">
+            <span>🍕</span>
+            <small>02</small>
+          </div>
+          <div class="product-info">
+            <span class="product-category">PIZZAS</span>
+            <h3>Pizza napolitana</h3>
+            <p>Consultá la disponibilidad y los tamaños.</p>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="pizzas">
+          <div class="product-visual pizza-visual third">
+            <span>🍕</span>
+            <small>03</small>
+          </div>
+          <div class="product-info">
+            <span class="product-category">PIZZAS</span>
+            <h3>Fugazzeta rellena</h3>
+            <p>Consultá la disponibilidad y los tamaños.</p>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="empanadas">
+          <div class="product-visual empanada-visual">
+            <span>🥟</span>
+            <small>04</small>
+          </div>
+          <div class="product-info">
+            <span class="product-category">EMPANADAS</span>
+            <h3>Empanadas</h3>
+            <p>Consultá los gustos disponibles.</p>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="menu-note">
+        Menú de demostración. Variedades, disponibilidad y precios
+        pendientes de confirmación por Pizzería Hook.
+      </p>
+
+      <div class="menu-bottom">
+        <p>¿Ya sabés qué vas a pedir?</p>
+        <a href="#contacto" class="btn btn-dark">CONTACTANOS ↗</a>
+      </div>
+
+    </section>
+
+    <section class="highlight">
+      <div class="highlight-content">
+        <span class="eyebrow">TU PRÓXIMO PEDIDO</span>
+        <h2>HOY ES UN<br><span>BUEN DÍA</span><br>PARA PIZZA.</h2>
+        <a href="#contacto" class="btn btn-yellow">ENCONTRANOS ↗</a>
+      </div>
+    </section>
+
+    <section class="contact-section section" id="contacto">
+
+      <div class="section-tag">ESTAMOS CERCA TUYO</div>
+      <h2>¿NOS <span>ENCONTRAMOS?</span></h2>
+
+      <div class="contact-grid">
+
+        <div class="contact-card">
+          <span class="contact-icon">📍</span>
+          <h3>VISITANOS</h3>
+          <p>Av. Ruiz Huidobro 4070<br>Saavedra, Buenos Aires</p>
+          <a href="https://www.google.com/maps/search/?api=1&query=Av.+Ruiz+Huidobro+4070+Saavedra+Buenos+Aires"
+             target="_blank" rel="noopener">CÓMO LLEGAR ↗</a>
+        </div>
+
+        <div class="contact-card">
+          <span class="contact-icon">📞</span>
+          <h3>LLAMANOS</h3>
+          <p>Consultas y pedidos<br>por teléfono.</p>
+          <a href="tel:+541145452907">4545-2907 ↗</a>
+        </div>
+
+        <div class="contact-card">
+          <span class="contact-icon">📱</span>
+          <h3>INSTAGRAM</h3>
+          <p>Seguinos y conocé<br>nuestras novedades.</p>
+          <a href="https://www.instagram.com/hook.pizzeria/"
+             target="_blank" rel="noopener">VER INSTAGRAM ↗</a>
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <a href="#" class="logo">HOOK<span>.</span></a>
+    <p>Pizza & Empanadas · Saavedra</p>
+    <span>© <span id="year"></span> HOOK. Todos los derechos reservados.</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
